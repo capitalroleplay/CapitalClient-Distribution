@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "configVersion": 2,
+  "issuedAtUtc": "2026-12-15T16:11:23.2796613\u002B00:00",
+  "expiresAtUtc": "2027-12-15T16:11:23.2796613\u002B00:00",
+  "keyPolicy": {
+    "activeKeyIds": [
+      "capital-prod-p256-2026-12"
+    ],
+    "revokedKeyIds": [],
+    "publicKeys": [
+      {
+        "keyId": "capital-prod-p256-2026-12",
+        "algorithm": "ECDSA-P256-SHA256-P1363",
+        "spkiBase64": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEHzbe2\u002B69VjYRHFrn6PeCpVZbbhvq6BtEwHgKzZngIAX2\u002BP8yNN/n2J/9fJ3Z5ZY88yT9HP\u002BcT1enfGPk433Zpw=="
+      }
+    ]
+  },
+  "maintenance": {
+    "enabled": false,
+    "message": ""
+  },
+  "server": {
+    "host": "188.127.241.17",
+    "port": 22003
+  },
+  "launcherPolicy": {
+    "minimumSupportedVersion": "0.1.0",
+    "latestVersion": "0.1.0",
+    "mandatoryUpdate": false,
+    "maxOfflineCacheAgeHours": 72
+  },
+  "components": {
+    "launcher": null,
+    "gta": {
+      "version": "1.0.0",
+      "primaryBaseUrl": "https://github.com/capitalroleplay/CapitalClient-Distribution/releases/latest/download",
+      "backupBaseUrl": "https://raw.githubusercontent.com/capitalroleplay/CapitalClient-Distribution/main",
+      "manifestPath": "/gta-manifest.signed.json",
+      "manifestSha256": "013e236eaf4aca3c97fbf8579d943ab44b829f9d991d029775462fc595289b45"
+    },
+    "mta": {
+      "version": "1.6.0",
+      "primaryBaseUrl": "https://github.com/capitalroleplay/CapitalClient-Distribution/releases/latest/download",
+      "backupBaseUrl": "https://raw.githubusercontent.com/capitalroleplay/CapitalClient-Distribution/main",
+      "manifestPath": "/mta-manifest.signed.json",
+      "manifestSha256": "74f4bcb6fcaa959eca20910dcc0e4d394cf6bdb6b25da6e8db991dca93a8d473"
+    },
+    "capitalFiles": null
+  },
+  "signatures": [
+    {
+      "keyId": "capital-prod-p256-2026-12",
+      "algorithm": "ECDSA-P256-SHA256-P1363",
+      "value": "n4DZsZjjS9RB\u002BWKblMJsyl6XCONy\u002ByEZ3cW\u002BZXLRdpUZbU8XLq6dhIGigTZLta3SdZcZDTyf7wacCLyNbNqrww=="
+    }
+  ]
+}
