@@ -1,9 +1,9 @@
 {
   "Version": 1,
-  "UpdatedAtUtc": "2026-12-16T17:51:45.6322276+00:00",
+  "UpdatedAtUtc": "2026-12-16T18:14:32.2103428+00:00",
   "MaintenanceEnabled": false,
-  "MaintenanceStartUtc": null,
-  "MaintenanceEndUtc": null,
+  "MaintenanceStartUtc": "2026-12-16T18:15:00+00:00",
+  "MaintenanceEndUtc": "2026-12-16T18:16:00+00:00",
   "MaintenanceMessage": "Serverd\u0259 texniki i\u015Fl\u0259r apar\u0131l\u0131r.",
   "MaintenanceBypassPasswordSha256": null,
   "ServerPasswordEnabled": true,
