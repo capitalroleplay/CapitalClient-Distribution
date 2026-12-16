@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "UpdatedAtUtc": "2026-12-16T17:44:59.6353981+00:00",
+  "UpdatedAtUtc": "2026-12-16T17:46:04.1044597+00:00",
   "MaintenanceEnabled": false,
   "MaintenanceStartUtc": null,
   "MaintenanceEndUtc": null,
@@ -10,43 +10,59 @@
   "ServerPasswordSha256": null,
   "News": [
     {
-      "Id": "98a9ea2a8668449eaf3f6bbff5ca2c95",
-      "Badge": "amgfhj",
-      "Title": "gfhfg",
-      "Summary": "fghgfh",
-      "PublishedAtUtc": "2026-12-16T17:44:58.2506023+00:00",
+      "Id": "d5e437870db44935965c41fe776ed919",
+      "Badge": "yeni",
+      "Title": "7",
+      "Summary": "7",
+      "PublishedAtUtc": "2026-12-16T17:46:03.3199242+00:00",
       "IsPinned": true
     },
     {
-      "Id": "1a22b62449c042b980e01b74fa80bd01",
-      "Badge": "ok",
-      "Title": "ok",
-      "Summary": "ok",
-      "PublishedAtUtc": "2026-12-16T17:38:20.9372334+00:00",
+      "Id": "dfe0df1f203849299f291386b103c730",
+      "Badge": "yeni",
+      "Title": "6",
+      "Summary": "6",
+      "PublishedAtUtc": "2026-12-16T17:46:01.3680142+00:00",
       "IsPinned": true
     },
     {
-      "Id": "f383146a38f14a5c8655a7398ee5f157",
-      "Badge": "Yenilik",
-      "Title": "fghfgh",
-      "Summary": "gfhfh",
-      "PublishedAtUtc": "2026-12-16T17:28:57.8103047+00:00",
-      "IsPinned": false
-    },
-    {
-      "Id": "dc9dc33ec6544066a25707266fac95fb",
-      "Badge": "Yenilik",
-      "Title": "sasdas",
-      "Summary": "saddsf",
-      "PublishedAtUtc": "2026-12-16T17:28:14.2688807+00:00",
+      "Id": "4207d37de67349e588c1a9111b73666b",
+      "Badge": "yeni",
+      "Title": "5",
+      "Summary": "5",
+      "PublishedAtUtc": "2026-12-16T17:45:59.7440802+00:00",
       "IsPinned": true
     },
     {
-      "Id": "077fdf9372f14460adbe084d75620045",
-      "Badge": "Yenilik",
-      "Title": "test",
-      "Summary": "test",
-      "PublishedAtUtc": "2026-12-16T16:45:31.2079189+00:00",
+      "Id": "a26fec680fd84b928117e30c4a56e848",
+      "Badge": "yeni",
+      "Title": "4",
+      "Summary": "4",
+      "PublishedAtUtc": "2026-12-16T17:45:57.7046749+00:00",
+      "IsPinned": true
+    },
+    {
+      "Id": "793dfded90a84c639b18ba461145597a",
+      "Badge": "yeni",
+      "Title": "3",
+      "Summary": "3",
+      "PublishedAtUtc": "2026-12-16T17:45:55.6561449+00:00",
+      "IsPinned": true
+    },
+    {
+      "Id": "83881bd36d70499aa626062421254664",
+      "Badge": "yeni",
+      "Title": "2",
+      "Summary": "2",
+      "PublishedAtUtc": "2026-12-16T17:45:52.3525369+00:00",
+      "IsPinned": true
+    },
+    {
+      "Id": "6e249827b1b14a0bb808d1a6ca6c1a16",
+      "Badge": "yeni",
+      "Title": "1",
+      "Summary": "2",
+      "PublishedAtUtc": "2026-12-16T17:45:47.5284624+00:00",
       "IsPinned": true
     }
   ]
