@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "UpdatedAtUtc": "2026-12-16T17:38:25.4809279+00:00",
+  "UpdatedAtUtc": "2026-12-16T17:44:59.6353981+00:00",
   "MaintenanceEnabled": false,
   "MaintenanceStartUtc": null,
   "MaintenanceEndUtc": null,
@@ -9,6 +9,14 @@
   "ServerPasswordEnabled": true,
   "ServerPasswordSha256": null,
   "News": [
+    {
+      "Id": "98a9ea2a8668449eaf3f6bbff5ca2c95",
+      "Badge": "amgfhj",
+      "Title": "gfhfg",
+      "Summary": "fghgfh",
+      "PublishedAtUtc": "2026-12-16T17:44:58.2506023+00:00",
+      "IsPinned": true
+    },
     {
       "Id": "1a22b62449c042b980e01b74fa80bd01",
       "Badge": "ok",
