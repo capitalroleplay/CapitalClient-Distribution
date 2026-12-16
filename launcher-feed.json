@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "UpdatedAtUtc": "2026-12-16T17:28:59.7148326+00:00",
+  "UpdatedAtUtc": "2026-12-16T17:38:25.4809279+00:00",
   "MaintenanceEnabled": false,
   "MaintenanceStartUtc": null,
   "MaintenanceEndUtc": null,
@@ -9,6 +9,14 @@
   "ServerPasswordEnabled": true,
   "ServerPasswordSha256": null,
   "News": [
+    {
+      "Id": "1a22b62449c042b980e01b74fa80bd01",
+      "Badge": "ok",
+      "Title": "ok",
+      "Summary": "ok",
+      "PublishedAtUtc": "2026-12-16T17:38:20.9372334+00:00",
+      "IsPinned": true
+    },
     {
       "Id": "f383146a38f14a5c8655a7398ee5f157",
       "Badge": "Yenilik",
