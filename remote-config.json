@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "configVersion": 2,
-  "issuedAtUtc": "2026-12-15T16:11:23.2796613\u002B00:00",
-  "expiresAtUtc": "2027-12-15T16:11:23.2796613\u002B00:00",
+  "configVersion": 3,
+  "issuedAtUtc": "2026-12-15T20:24:51.7699647\u002B00:00",
+  "expiresAtUtc": "2027-12-15T20:24:51.7761331\u002B00:00",
   "keyPolicy": {
     "activeKeyIds": [
       "capital-prod-p256-2026-12"
@@ -22,7 +22,7 @@
   },
   "server": {
     "host": "188.127.241.17",
-    "port": 22003
+    "port": 25022
   },
   "launcherPolicy": {
     "minimumSupportedVersion": "0.1.0",
@@ -52,7 +52,7 @@
     {
       "keyId": "capital-prod-p256-2026-12",
       "algorithm": "ECDSA-P256-SHA256-P1363",
-      "value": "n4DZsZjjS9RB\u002BWKblMJsyl6XCONy\u002ByEZ3cW\u002BZXLRdpUZbU8XLq6dhIGigTZLta3SdZcZDTyf7wacCLyNbNqrww=="
+      "value": "Jk1DcHw5WFyuVzf/HUM1Q\u002B/rZPTdmyeAfXXner6hGMLpwLW5In8lAWjv6cHWUAuJhus8BCUN5L1SsQXdN0sCug=="
     }
   ]
 }
