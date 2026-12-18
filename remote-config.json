@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "configVersion": 5,
-  "issuedAtUtc": "2026-12-18T18:21:46.514715Z",
-  "expiresAtUtc": "2027-12-18T18:21:46.514715Z",
+  "issuedAtUtc": "2026-12-18T18:24:46.672765Z",
+  "expiresAtUtc": "2027-12-18T18:24:46.672765Z",
   "keyPolicy": {
     "activeKeyIds": [
       "capital-prod-p256-2026-12"
@@ -26,17 +26,17 @@
   },
   "launcherPolicy": {
     "minimumSupportedVersion": "0.1.0",
-    "latestVersion": "0.1.2",
+    "latestVersion": "0.1.3",
     "mandatoryUpdate": false,
     "maxOfflineCacheAgeHours": 72
   },
   "components": {
     "launcher": {
-      "version": "0.1.2",
-      "primaryBaseUrl": "https://github.com/capitalroleplay/CapitalClient-Distribution/releases/download/launcher-0.1.2",
-      "backupBaseUrl": "https://github.com/capitalroleplay/CapitalClient-Distribution/releases/download/launcher-0.1.2",
+      "version": "0.1.3",
+      "primaryBaseUrl": "https://github.com/capitalroleplay/CapitalClient-Distribution/releases/download/launcher-0.1.3",
+      "backupBaseUrl": "https://github.com/capitalroleplay/CapitalClient-Distribution/releases/download/launcher-0.1.3",
       "manifestPath": "/launcher-manifest.signed.json",
-      "manifestSha256": "e2e0d252cb07eaeaeb863320b990739becd95bd12ae64ef966422fba85c84b9c"
+      "manifestSha256": "5076d0d7d9193492d7d1f56d57f48519a6477cdb61a51763d9f324298ea247a1"
     },
     "gta": {
       "version": "1.0.0",
@@ -58,7 +58,7 @@
     {
       "keyId": "capital-prod-p256-2026-12",
       "algorithm": "ECDSA-P256-SHA256-P1363",
-      "value": "Ul3eJaax4CH2st5jLjP69FVmDQ3hHSWlBQioaZxxN/FLv51zC2nsaDhE1mTt+ixWFMdZIpxbITOW+YyotXMapw=="
+      "value": "nMglez+HiefeqKn6fvDSPMr2b2qLx69xVfW9pPc7+Z70+1dYBlMsYNl6mPLrNubvfMYTWIR5C/4Gy9K79FVLrA=="
     }
   ]
 }
