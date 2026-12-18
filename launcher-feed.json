@@ -1,69 +1,12 @@
 {
   "Version": 1,
-  "UpdatedAtUtc": "2026-12-16T18:31:49.8015606+00:00",
-  "MaintenanceEnabled": false,
-  "MaintenanceStartUtc": "2026-12-16T18:32:00+00:00",
-  "MaintenanceEndUtc": "2026-12-16T18:42:00+00:00",
+  "UpdatedAtUtc": "2026-12-18T19:09:40.1912748+00:00",
+  "MaintenanceEnabled": true,
+  "MaintenanceStartUtc": null,
+  "MaintenanceEndUtc": null,
   "MaintenanceMessage": "Serverd\u0259 texniki i\u015Fl\u0259r apar\u0131l\u0131r.",
   "MaintenanceBypassPasswordSha256": null,
-  "ServerPasswordEnabled": true,
-  "ServerPasswordSha256": "0992be817e74d9d66deef7fcc50c7e2f60549805d3d7d15bb3787a77d37772e4",
-  "News": [
-    {
-      "Id": "d5e437870db44935965c41fe776ed919",
-      "Badge": "yeni",
-      "Title": "7",
-      "Summary": "7",
-      "PublishedAtUtc": "2026-12-16T17:46:03.3199242+00:00",
-      "IsPinned": true
-    },
-    {
-      "Id": "dfe0df1f203849299f291386b103c730",
-      "Badge": "yeni",
-      "Title": "6",
-      "Summary": "6",
-      "PublishedAtUtc": "2026-12-16T17:46:01.3680142+00:00",
-      "IsPinned": true
-    },
-    {
-      "Id": "4207d37de67349e588c1a9111b73666b",
-      "Badge": "yeni",
-      "Title": "5",
-      "Summary": "5",
-      "PublishedAtUtc": "2026-12-16T17:45:59.7440802+00:00",
-      "IsPinned": true
-    },
-    {
-      "Id": "a26fec680fd84b928117e30c4a56e848",
-      "Badge": "yeni",
-      "Title": "4",
-      "Summary": "4",
-      "PublishedAtUtc": "2026-12-16T17:45:57.7046749+00:00",
-      "IsPinned": true
-    },
-    {
-      "Id": "793dfded90a84c639b18ba461145597a",
-      "Badge": "yeni",
-      "Title": "3",
-      "Summary": "3",
-      "PublishedAtUtc": "2026-12-16T17:45:55.6561449+00:00",
-      "IsPinned": true
-    },
-    {
-      "Id": "83881bd36d70499aa626062421254664",
-      "Badge": "yeni",
-      "Title": "2",
-      "Summary": "2",
-      "PublishedAtUtc": "2026-12-16T17:45:52.3525369+00:00",
-      "IsPinned": true
-    },
-    {
-      "Id": "6e249827b1b14a0bb808d1a6ca6c1a16",
-      "Badge": "yeni",
-      "Title": "1",
-      "Summary": "2",
-      "PublishedAtUtc": "2026-12-16T17:45:47.5284624+00:00",
-      "IsPinned": true
-    }
-  ]
+  "ServerPasswordEnabled": false,
+  "ServerPasswordSha256": null,
+  "News": []
 }
