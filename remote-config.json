@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "configVersion": 3,
-  "issuedAtUtc": "2026-12-15T20:24:51.7699647\u002B00:00",
-  "expiresAtUtc": "2027-12-15T20:24:51.7761331\u002B00:00",
+  "configVersion": 4,
+  "issuedAtUtc": "2026-12-18T18:07:56.493619Z",
+  "expiresAtUtc": "2027-12-18T18:07:56.493619Z",
   "keyPolicy": {
     "activeKeyIds": [
       "capital-prod-p256-2026-12"
@@ -12,7 +12,7 @@
       {
         "keyId": "capital-prod-p256-2026-12",
         "algorithm": "ECDSA-P256-SHA256-P1363",
-        "spkiBase64": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEHzbe2\u002B69VjYRHFrn6PeCpVZbbhvq6BtEwHgKzZngIAX2\u002BP8yNN/n2J/9fJ3Z5ZY88yT9HP\u002BcT1enfGPk433Zpw=="
+        "spkiBase64": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEHzbe2+69VjYRHFrn6PeCpVZbbhvq6BtEwHgKzZngIAX2+P8yNN/n2J/9fJ3Z5ZY88yT9HP+cT1enfGPk433Zpw=="
       }
     ]
   },
@@ -26,12 +26,18 @@
   },
   "launcherPolicy": {
     "minimumSupportedVersion": "0.1.0",
-    "latestVersion": "0.1.0",
+    "latestVersion": "0.1.1",
     "mandatoryUpdate": false,
     "maxOfflineCacheAgeHours": 72
   },
   "components": {
-    "launcher": null,
+    "launcher": {
+      "version": "0.1.1",
+      "primaryBaseUrl": "https://github.com/capitalroleplay/CapitalClient-Distribution/releases/download/launcher-0.1.1",
+      "backupBaseUrl": "https://github.com/capitalroleplay/CapitalClient-Distribution/releases/download/launcher-0.1.1",
+      "manifestPath": "/launcher-manifest.signed.json",
+      "manifestSha256": "2abbef209b954b2c75e6edb2fc05d348b38aa8be9db268eb79e29d03e61b1b58"
+    },
     "gta": {
       "version": "1.0.0",
       "primaryBaseUrl": "https://github.com/capitalroleplay/CapitalClient-Distribution/releases/latest/download",
@@ -52,7 +58,7 @@
     {
       "keyId": "capital-prod-p256-2026-12",
       "algorithm": "ECDSA-P256-SHA256-P1363",
-      "value": "Jk1DcHw5WFyuVzf/HUM1Q\u002B/rZPTdmyeAfXXner6hGMLpwLW5In8lAWjv6cHWUAuJhus8BCUN5L1SsQXdN0sCug=="
+      "value": "33+ZzQ8kEgswkO0s9KTdz44j1EUIQ52KklZnxun3S2KXCx94H7vJAm5USF7/hYh6osQgeJlzohLnqnXD0x3klw=="
     }
   ]
 }
